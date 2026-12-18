@@ -1,0 +1,8 @@
+{
+  "appId": "in.indore.dayaludoodhbhandar",
+  "appName": "DAYALU DOODH BHANDAR",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false }
+}
